@@ -1,8 +1,57 @@
 {
   "format": 1,
-  "actualizat": "2026-12-18T16:53:15+02:00",
+  "actualizat": "2026-12-18T20:40:02+02:00",
   "editie": "Ediția săptămânală 51/2026",
   "stiri": [
+    {
+      "id": "2026-12-18-mmuncii-proiect-hg-salariu-minim-2027",
+      "titlu": "Ministerul Muncii a publicat proiectul de hotărâre de Guvern pentru stabilirea salariului de bază minim brut pe țară garantat în plată pentru 2027.",
+      "ce_se_schimba": "Pe site-ul Ministerului Muncii au fost publicate, în decembrie 2026, proiectul de hotărâre a Guvernului pentru stabilirea salariului de bază minim brut pe țară garantat în plată și nota de fundamentare aferentă, pentru anul 2027. Este încă proiect: hotărârea nu este adoptată și nu este publicată în Monitorul Oficial. Suma propusă, data de la care s-ar aplica și eventualele prevederi privind suma netaxabilă sunt de confirmat din textul proiectului și, ulterior, din hotărârea adoptată.",
+      "ce_ai_de_facut": "Nu modificați încă salariile minime din statele de plată. Urmăriți adoptarea hotărârii și publicarea în Monitorul Oficial, apoi actualizați contractele și actele adiționale ale salariaților plătiți cu salariul minim, de la data prevăzută în hotărâre.",
+      "stare": "proiect",
+      "de_la": null,
+      "publicat": null,
+      "etichete": [
+        "Salarii",
+        "Contribuții"
+      ],
+      "surse": [
+        {
+          "nume": "Ministerul Muncii — Proiect de HG pentru stabilirea salariului de bază minim brut pe țară garantat în plată (2027)",
+          "link": "https://mmuncii.gov.ro/wp-content/uploads/2026/12/HG-Sal-minim-2027.pdf"
+        },
+        {
+          "nume": "Ministerul Muncii — Nota de fundamentare a proiectului de HG privind salariul minim 2027",
+          "link": "https://mmuncii.gov.ro/wp-content/uploads/2026/12/NF-HG-salariul-minim-2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-mf-proiect-masuri-fiscal-bugetare-2027",
+      "titlu": "Ministerul Finanțelor a pus în transparență decizională un pachet de măsuri fiscal-bugetare pentru bugetul pe 2027, inclusiv un proiect de ordonanță de urgență.",
+      "ce_se_schimba": "Ministerul Finanțelor a anunțat publicarea în transparență decizională a pachetului de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027 și continuarea reducerii deficitului bugetar. Pe pagina de transparență a ministerului apare, în decembrie 2026, un proiect de ordonanță de urgență „privind unele măsuri fiscal-bugetare, prorogarea unor…” (titlul complet de confirmat), împreună cu nota de fundamentare. Măsurile concrete (impozite, cote, praguri, termene) și data de aplicare sunt de confirmat din textul proiectului; până la adoptare și publicarea în Monitorul Oficial nu se aplică nimic.",
+      "ce_ai_de_facut": "Citiți proiectul și nota de fundamentare pe site-ul Ministerului Finanțelor și urmăriți forma adoptată. Nu modificați încă calculele de impozite sau contribuții pentru 2027 pe baza proiectului.",
+      "stare": "proiect",
+      "de_la": null,
+      "publicat": null,
+      "etichete": [
+        "Altele"
+      ],
+      "surse": [
+        {
+          "nume": "Ministerul Finanțelor — Proiect de ordonanță de urgență privind unele măsuri fiscal-bugetare (transparență decizională)",
+          "link": "https://mfinante.gov.ro/static/10/Mfp/transparenta/proiectOUGmasuri_15122026.pdf"
+        },
+        {
+          "nume": "Ministerul Finanțelor — Nota de fundamentare a proiectului de ordonanță de urgență",
+          "link": "https://mfinante.gov.ro/static/10/Mfp/transparenta/NFproiectOUGmasuri_15122026.pdf"
+        },
+        {
+          "nume": "Ministerul Finanțelor — Comunicat: pachetul de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027",
+          "link": "https://mfinante.gov.ro/despre-minister/-/asset_publisher/uwgr/content/ministerul-finan-c8-9belor-public-c4-83-c3-aen-transparen-c8-9b-c4-83-decizional-c4-83-pachetul-de-m-c4-83suri-fiscal-bugetare-pentru-fundamentarea-bugetului-pe-anul-2027-c8-99i-continuarea-reducerii-deficitului-bugetar"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-anaf-termene-decembrie-2026",
       "titlu": "Declarațiile lunare cu termen în 25 ale lunii se depun în decembrie până luni, 21 decembrie 2026, conform calendarului fiscal ANAF.",
