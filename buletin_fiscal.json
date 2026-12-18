@@ -1,6 +1,46 @@
 {
   "format": 1,
-  "actualizat": "2026-12-18T16:31:39+02:00",
+  "actualizat": "2026-12-18T16:52:12+02:00",
   "editie": "Ediția săptămânală 51/2026",
-  "stiri": []
+  "stiri": [
+    {
+      "id": "2026-12-18-anaf-termene-decembrie-2026",
+      "titlu": "Declarațiile lunare cu termen în 25 ale lunii se depun în decembrie până luni, 21 decembrie 2026, conform calendarului fiscal ANAF.",
+      "ce_se_schimba": "În calendarul obligațiilor fiscale pe 2026 publicat de ANAF, declarațiile care au de obicei termen pe 25 ale lunii apar în decembrie cu data limită luni, 21 decembrie: D100, D112, D300, D301, D307, D390 VIES, precum și notificarea 010 pentru TVA la încasare. Tot în calendar, D394 are termen miercuri, 30 decembrie, iar D406 (SAF-T, pentru categoriile prevăzute acolo), D216 (impozitul special pe bunurile de valoare mare) și D398 (OSS) au termen joi, 31 decembrie. Plata obligațiilor aferente urmează regulile fiecărui impozit; termenele de plată sunt de verificat în calendar.",
+      "ce_ai_de_facut": "Programați depunerea D100, D112, D300 și D390 pentru noiembrie până la 21 decembrie 2026, nu până la 25. Verificați în calendarul ANAF termenele pentru fiecare client, în special D394 (30 decembrie) și D406 (31 decembrie). Termenele din ianuarie 2027 sunt de confirmat după publicarea calendarului pe 2027.",
+      "stare": "in_vigoare",
+      "de_la": "2026-12-21",
+      "publicat": "2026-12-18",
+      "etichete": [
+        "Declarații",
+        "TVA",
+        "Salarii",
+        "SAF-T"
+      ],
+      "surse": [
+        {
+          "nume": "ANAF — Calendarul obligațiilor fiscale pentru anul 2026, luna decembrie",
+          "link": "https://static.anaf.ro/static/10/Anaf/AsistentaContribuabili_r/Calendar/Calendar_obligatii_fiscale_2025.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-anaf-omadr-308-2026",
+      "titlu": "A apărut ordinul care stabilește norma anuală de venit pentru punctul gastronomic local pe anul 2027.",
+      "ce_se_schimba": "Ordinul ministrului agriculturii și dezvoltării rurale nr. 308/2026 stabilește norma anuală de venit pentru punctul gastronomic local, precum și coeficienții de corecție ai acesteia, pentru anul 2027. Ordinul a fost publicat în Monitorul Oficial în perioada 16–20 noiembrie 2026, conform listei ANAF „Noutăți legislative” nr. 36. Valorile normei nu sunt preluate aici; sunt de confirmat din textul ordinului.",
+      "ce_ai_de_facut": "Pentru clienții persoane fizice care au punct gastronomic local, verificați în textul Ordinului MADR nr. 308/2026 norma și coeficientul de corecție aplicabile pentru 2027.",
+      "stare": "adoptat",
+      "de_la": "2027-01-01",
+      "publicat": null,
+      "etichete": [
+        "Altele"
+      ],
+      "surse": [
+        {
+          "nume": "ANAF — Noutăți legislative nr. 36 din 26.11.2026 (acte publicate în Monitorul Oficial 16.11–20.11.2026)",
+          "link": "https://static.anaf.ro/static/10/Anaf/legislatie/Noutati_legislative_36_2026.pdf"
+        }
+      ]
+    }
+  ]
 }
