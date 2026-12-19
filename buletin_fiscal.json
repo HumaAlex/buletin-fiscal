@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "actualizat": "2026-12-18T20:40:02+02:00",
-  "editie": "Ediția săptămânală 51/2026",
+  "actualizat": "2026-12-19T20:55:00+02:00",
+  "editie": "Actualizare zilnică 19.12.2026",
   "stiri": [
     {
       "id": "2026-12-18-mmuncii-proiect-hg-salariu-minim-2027",
@@ -29,7 +29,7 @@
     {
       "id": "2026-12-18-mf-proiect-masuri-fiscal-bugetare-2027",
       "titlu": "Ministerul Finanțelor a pus în transparență decizională un pachet de măsuri fiscal-bugetare pentru bugetul pe 2027, inclusiv un proiect de ordonanță de urgență.",
-      "ce_se_schimba": "Ministerul Finanțelor a anunțat publicarea în transparență decizională a pachetului de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027 și continuarea reducerii deficitului bugetar. Pe pagina de transparență a ministerului apare, în decembrie 2026, un proiect de ordonanță de urgență „privind unele măsuri fiscal-bugetare, prorogarea unor…” (titlul complet de confirmat), împreună cu nota de fundamentare. Măsurile concrete (impozite, cote, praguri, termene) și data de aplicare sunt de confirmat din textul proiectului; până la adoptare și publicarea în Monitorul Oficial nu se aplică nimic.",
+      "ce_se_schimba": "Ministerul Finanțelor a anunțat publicarea în transparență decizională a pachetului de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027 și continuarea reducerii deficitului bugetar. Pe pagina de transparență a ministerului apare, în decembrie 2026, un proiect de ordonanță de urgență „privind unele măsuri fiscal-bugetare, prorogarea unor…” (titlul complet de confirmat), împreună cu nota de fundamentare. Măsurile concrete (impozite, cote, praguri, termene) și data de aplicare sunt de confirmat din textul proiectului; până la adoptare și publicarea în Monitorul Oficial nu se aplică nimic. Actualizare 19.12.2026: Guvernul a publicat informația de presă privind actele normative adoptate în ședința din 18 decembrie 2026; dacă ordonanța pe 2027 a fost adoptată și în ce formă, numărul ei și publicarea în Monitorul Oficial sunt de confirmat. Până la confirmare, starea rămâne „proiect”.",
       "ce_ai_de_facut": "Citiți proiectul și nota de fundamentare pe site-ul Ministerului Finanțelor și urmăriți forma adoptată. Nu modificați încă calculele de impozite sau contribuții pentru 2027 pe baza proiectului.",
       "stare": "proiect",
       "de_la": null,
@@ -49,6 +49,10 @@
         {
           "nume": "Ministerul Finanțelor — Comunicat: pachetul de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027",
           "link": "https://mfinante.gov.ro/despre-minister/-/asset_publisher/uwgr/content/ministerul-finan-c8-9belor-public-c4-83-c3-aen-transparen-c8-9b-c4-83-decizional-c4-83-pachetul-de-m-c4-83suri-fiscal-bugetare-pentru-fundamentarea-bugetului-pe-anul-2027-c8-99i-continuarea-reducerii-deficitului-bugetar"
+        },
+        {
+          "nume": "Guvernul României — Informație de presă privind actele normative adoptate în ședința din 18 decembrie 2026",
+          "link": "https://gov.ro/ro/guvernul/sedinte-guvern/informatie-de-presa-privind-actele-normative-adoptate-in-edinta-guvernului-romaniei-din-18-decembrie-2026"
         }
       ]
     },
@@ -70,6 +74,30 @@
         {
           "nume": "ANAF — Calendarul obligațiilor fiscale pentru anul 2026, luna decembrie",
           "link": "https://static.anaf.ro/static/10/Anaf/AsistentaContribuabili_r/Calendar/Calendar_obligatii_fiscale_2025.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-anaf-opanaf-1636-2026",
+      "titlu": "ANAF a emis Ordinul nr. 1636/2026, care aprobă o nouă procedură privind declararea contribuabililor inactivi.",
+      "ce_se_schimba": "Pe Portalul legislativ apar Ordinul președintelui ANAF nr. 1636 din 25 noiembrie 2026 și procedura aprobată prin el, cu aceeași dată, privind declararea contribuabililor inactivi. Inactivitatea fiscală are consecințe importante: anularea din oficiu a înregistrării în scopuri de TVA și, pentru clienții firmei inactive, riscul de a pierde dreptul de deducere a TVA. Ce declarații verifică ANAF înainte de declararea ca inactiv (de exemplu dacă D406 SAF-T este inclusă), termenul pentru remedierea situației după notificare, numărul și data Monitorului Oficial sunt de confirmat din textul ordinului.",
+      "ce_ai_de_facut": "Verificați pentru fiecare client că declarațiile lunare și trimestriale (D100, D112, D300, D394, D406 etc.) sunt depuse la zi. Dacă un client primește o notificare de la ANAF privind inactivitatea, răspundeți în termenul indicat în notificare și depuneți declarațiile lipsă.",
+      "stare": "in_vigoare",
+      "de_la": null,
+      "publicat": null,
+      "etichete": [
+        "Declarații",
+        "TVA",
+        "SAF-T"
+      ],
+      "surse": [
+        {
+          "nume": "Portal legislativ — Ordinul ANAF nr. 1636 din 25.11.2026",
+          "link": "https://legislatie.just.ro/Public/DetaliiDocument/316714"
+        },
+        {
+          "nume": "Portal legislativ — Procedura din 25.11.2026 aprobată prin Ordinul ANAF nr. 1636/2026",
+          "link": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/316972"
         }
       ]
     },
