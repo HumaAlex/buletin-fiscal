@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "actualizat": "2026-12-20T20:38:00+02:00",
-  "editie": "Actualizare zilnică 20.12.2026",
+  "actualizat": "2026-12-21T20:55:00+02:00",
+  "editie": "Actualizare zilnică 21.12.2026",
   "stiri": [
     {
       "id": "2026-12-18-mmuncii-proiect-hg-salariu-minim-2027",
@@ -29,7 +29,7 @@
     {
       "id": "2026-12-18-mf-proiect-masuri-fiscal-bugetare-2027",
       "titlu": "Ministerul Finanțelor a pus în transparență decizională un pachet de măsuri fiscal-bugetare pentru bugetul pe 2027, inclusiv un proiect de ordonanță de urgență.",
-      "ce_se_schimba": "Ministerul Finanțelor a anunțat publicarea în transparență decizională a pachetului de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027 și continuarea reducerii deficitului bugetar. Pe pagina de transparență a ministerului apare, în decembrie 2026, un proiect de ordonanță de urgență „privind unele măsuri fiscal-bugetare, prorogarea unor…” (titlul complet de confirmat), împreună cu nota de fundamentare. Măsurile concrete (impozite, cote, praguri, termene) și data de aplicare sunt de confirmat din textul proiectului; până la adoptare și publicarea în Monitorul Oficial nu se aplică nimic. Actualizare 19.12.2026: Guvernul a publicat informația de presă privind actele normative adoptate în ședința din 18 decembrie 2026; dacă ordonanța pe 2027 a fost adoptată și în ce formă, numărul ei și publicarea în Monitorul Oficial sunt de confirmat. Până la confirmare, starea rămâne „proiect”.",
+      "ce_se_schimba": "Ministerul Finanțelor a anunțat publicarea în transparență decizională a pachetului de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027 și continuarea reducerii deficitului bugetar. Pe pagina de transparență a ministerului apare, în decembrie 2026, un proiect de ordonanță de urgență „privind unele măsuri fiscal-bugetare, prorogarea unor…” (titlul complet de confirmat), împreună cu nota de fundamentare. Măsurile concrete (impozite, cote, praguri, termene) și data de aplicare sunt de confirmat din textul proiectului; până la adoptare și publicarea în Monitorul Oficial nu se aplică nimic. Actualizare 19.12.2026: Guvernul a publicat informația de presă privind actele normative adoptate în ședința din 18 decembrie 2026; dacă ordonanța pe 2027 a fost adoptată și în ce formă, numărul ei și publicarea în Monitorul Oficial sunt de confirmat. Actualizare 21.12.2026: pe Portalul legislativ apare o ordonanță de urgență nr. 54 din 18 decembrie 2026; dacă aceasta este ordonanța privind măsurile fiscal-bugetare pentru 2027, ce conține în forma adoptată și în ce Monitor Oficial a fost publicată sunt de confirmat din textul oficial. Până la confirmare, starea rămâne „proiect”.",
       "ce_ai_de_facut": "Citiți proiectul și nota de fundamentare pe site-ul Ministerului Finanțelor și urmăriți forma adoptată. Nu modificați încă calculele de impozite sau contribuții pentru 2027 pe baza proiectului.",
       "stare": "proiect",
       "de_la": null,
@@ -53,6 +53,10 @@
         {
           "nume": "Guvernul României — Informație de presă privind actele normative adoptate în ședința din 18 decembrie 2026",
           "link": "https://gov.ro/ro/guvernul/sedinte-guvern/informatie-de-presa-privind-actele-normative-adoptate-in-edinta-guvernului-romaniei-din-18-decembrie-2026"
+        },
+        {
+          "nume": "Portal legislativ — Ordonanța de urgență nr. 54 din 18.12.2026 (conținut de confirmat)",
+          "link": "https://legislatie.just.ro/Public/DetaliiDocument/317336"
         }
       ]
     },
