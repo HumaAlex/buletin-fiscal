@@ -1,8 +1,46 @@
 {
   "format": 1,
-  "actualizat": "2026-12-21T20:55:00+02:00",
-  "editie": "Actualizare zilnică 21.12.2026",
+  "actualizat": "2026-12-22T20:40:28+02:00",
+  "editie": "Actualizare zilnică 22.12.2026",
   "stiri": [
+    {
+      "id": "2026-12-17-anaf-com-1149-inactivare-efactura",
+      "titlu": "ANAF explică măsura propusă prin care firmele care nu transmit nicio factură în RO e-Factura timp de 3 luni consecutive ar putea fi declarate inactive.",
+      "ce_se_schimba": "Prin comunicatul ARPC 1149 din 17.12.2026, ANAF prezintă un nou criteriu de declarare în inactivitate fiscală, inclus în proiectul de ordonanță de urgență privind măsurile fiscal-bugetare aflat în consultare publică la Ministerul Finanțelor: contribuabilii obligați să emită facturi prin RO e-Factura care nu transmit nicio factură în sistem timp de 3 luni consecutive. Potrivit comunicatului, inactivarea nu ar fi automată: ANAF trimite întâi o notificare, iar contribuabilul are 5 zile de la comunicarea ei ca să transmită facturile datorate sau să arate că operațiunile lui nu au generat obligația de facturare prin sistem. Sunt menționați ca exceptați cei care vând către populație cu bon fiscal (art. 319 alin. (10) Cod fiscal) și cei fără activitate economică în perioadă care depun declarații în acest sens. Este încă proiect: forma adoptată, numărul actului și data de aplicare sunt de confirmat.",
+      "ce_ai_de_facut": "Verificați clienții care au perioade fără facturi transmise în RO e-Factura și dacă au obligația să transmită. Dacă un client primește o astfel de notificare după adoptarea măsurii, răspundeți în termenul de 5 zile indicat în notificare.",
+      "stare": "proiect",
+      "de_la": null,
+      "publicat": "2026-12-17",
+      "etichete": [
+        "e-Factura",
+        "Declarații",
+        "TVA"
+      ],
+      "surse": [
+        {
+          "nume": "ANAF — Comunicat ARPC 1149/17.12.2026: Precizări privind noua măsură de declarare în inactivitate fiscală",
+          "link": "https://cdn.anaf.ro/portal/uploads/com_1149_17dec2026_de9bd4054c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-mf-proiect-lege-buget-2027",
+      "titlu": "Ministerul Finanțelor a publicat în transparență decizională proiectul legii bugetului de stat pe anul 2027.",
+      "ce_se_schimba": "Pe site-ul Ministerului Finanțelor, la secțiunea de transparență decizională, apare proiectul „Legea bugetului de stat pe anul 2027”. Legea bugetului poate conține și măsuri care privesc firmele și salariații din sectorul bugetar; ce prevederi cu efect fiscal sau salarial conține și data publicării proiectului sunt de confirmat din text. Proiectul urmează să fie aprobat de Guvern și adoptat de Parlament; până atunci nu se aplică nimic.",
+      "ce_ai_de_facut": "Nu este nimic de făcut acum. Urmăriți împreună cu proiectul de ordonanță privind măsurile fiscal-bugetare pe 2027 forma finală adoptată.",
+      "stare": "proiect",
+      "de_la": null,
+      "publicat": null,
+      "etichete": [
+        "Altele"
+      ],
+      "surse": [
+        {
+          "nume": "Ministerul Finanțelor — Proiectul Legii bugetului de stat pe anul 2027",
+          "link": "https://mfinante.gov.ro/static/10/Mfp/transparenta/proiectbuget2027/proiectlegeabugetuluidestat2027.pdf"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-mmuncii-proiect-hg-salariu-minim-2027",
       "titlu": "Ministerul Muncii a publicat proiectul de hotărâre de Guvern pentru stabilirea salariului de bază minim brut pe țară garantat în plată pentru 2027.",
@@ -29,7 +67,7 @@
     {
       "id": "2026-12-18-mf-proiect-masuri-fiscal-bugetare-2027",
       "titlu": "Ministerul Finanțelor a pus în transparență decizională un pachet de măsuri fiscal-bugetare pentru bugetul pe 2027, inclusiv un proiect de ordonanță de urgență.",
-      "ce_se_schimba": "Ministerul Finanțelor a anunțat publicarea în transparență decizională a pachetului de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027 și continuarea reducerii deficitului bugetar. Pe pagina de transparență a ministerului apare, în decembrie 2026, un proiect de ordonanță de urgență „privind unele măsuri fiscal-bugetare, prorogarea unor…” (titlul complet de confirmat), împreună cu nota de fundamentare. Măsurile concrete (impozite, cote, praguri, termene) și data de aplicare sunt de confirmat din textul proiectului; până la adoptare și publicarea în Monitorul Oficial nu se aplică nimic. Actualizare 19.12.2026: Guvernul a publicat informația de presă privind actele normative adoptate în ședința din 18 decembrie 2026; dacă ordonanța pe 2027 a fost adoptată și în ce formă, numărul ei și publicarea în Monitorul Oficial sunt de confirmat. Actualizare 21.12.2026: pe Portalul legislativ apare o ordonanță de urgență nr. 54 din 18 decembrie 2026; dacă aceasta este ordonanța privind măsurile fiscal-bugetare pentru 2027, ce conține în forma adoptată și în ce Monitor Oficial a fost publicată sunt de confirmat din textul oficial. Până la confirmare, starea rămâne „proiect”.",
+      "ce_se_schimba": "Ministerul Finanțelor a anunțat publicarea în transparență decizională a pachetului de măsuri fiscal-bugetare pentru fundamentarea bugetului pe anul 2027 și continuarea reducerii deficitului bugetar. Pe pagina de transparență a ministerului apare, în decembrie 2026, un proiect de ordonanță de urgență „privind unele măsuri fiscal-bugetare, prorogarea unor…” (titlul complet de confirmat), împreună cu nota de fundamentare. Măsurile concrete (impozite, cote, praguri, termene) și data de aplicare sunt de confirmat din textul proiectului; până la adoptare și publicarea în Monitorul Oficial nu se aplică nimic. Actualizare 19.12.2026: Guvernul a publicat informația de presă privind actele normative adoptate în ședința din 18 decembrie 2026; dacă ordonanța pe 2027 a fost adoptată și în ce formă, numărul ei și publicarea în Monitorul Oficial sunt de confirmat. Actualizare 21.12.2026: pe Portalul legislativ apare o ordonanță de urgență nr. 54 din 18 decembrie 2026; dacă aceasta este ordonanța privind măsurile fiscal-bugetare pentru 2027, ce conține în forma adoptată și în ce Monitor Oficial a fost publicată sunt de confirmat din textul oficial. Actualizare 22.12.2026: în comunicatul din 17 decembrie 2026, ANAF descrie proiectul ca aflat încă în consultare publică și prezintă una dintre măsuri (inactivarea fiscală a firmelor fără facturi în RO e-Factura 3 luni consecutive). Până la confirmarea formei adoptate, starea rămâne „proiect”.",
       "ce_ai_de_facut": "Citiți proiectul și nota de fundamentare pe site-ul Ministerului Finanțelor și urmăriți forma adoptată. Nu modificați încă calculele de impozite sau contribuții pentru 2027 pe baza proiectului.",
       "stare": "proiect",
       "de_la": null,
@@ -57,6 +95,10 @@
         {
           "nume": "Portal legislativ — Ordonanța de urgență nr. 54 din 18.12.2026 (conținut de confirmat)",
           "link": "https://legislatie.just.ro/Public/DetaliiDocument/317336"
+        },
+        {
+          "nume": "ANAF — Comunicat ARPC 1149/17.12.2026",
+          "link": "https://cdn.anaf.ro/portal/uploads/com_1149_17dec2026_de9bd4054c.pdf"
         }
       ]
     },
